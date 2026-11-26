@@ -1,0 +1,31 @@
+profile_id,name,type,tier,grounded_claims,grounded_supported,grounded_contradicted,grounded_unverifiable,grounded_factuality,grounded_hallucination,grounded_rejections,baseline_claims,baseline_supported,baseline_contradicted,baseline_unverifiable,baseline_factuality,baseline_hallucination,baseline_invented_specifics,usefulness_winner,grounded_overall_score
+RES-01,Maple & Main Kitchen,restaurant,strong,4,4,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,99
+RES-02,The Copper Skillet,restaurant,average,6,6,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,62
+RES-03,Noodle House on 8th,restaurant,neglected,8,8,0,0,100.0,0.0,0,12,1,5,6,8.3,91.7,5,A,24
+RES-04,Bella's Trattoria,restaurant,strong,4,4,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,94
+RES-05,Smoky Joe's BBQ,restaurant,average,6,6,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,64
+SAL-06,Luxe Locks Studio,salon,average,4,4,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,71
+SAL-07,The Curl Bar,salon,neglected,8,8,0,0,100.0,0.0,0,12,1,5,6,8.3,91.7,5,A,23
+SAL-08,Studio Nine Hair,salon,strong,4,4,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,86
+SAL-09,Golden Comb Salon,salon,average,6,6,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,59
+SAL-10,Blush & Blade,salon,neglected,8,8,0,0,100.0,0.0,0,12,1,5,6,8.3,91.7,5,A,26
+PLU-11,ClearFlow Plumbing,plumbing,neglected,8,8,0,0,100.0,0.0,0,12,1,5,6,8.3,91.7,5,A,26
+PLU-12,Summit Pipe & Drain,plumbing,strong,4,4,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,99
+PLU-13,True North Plumbing,plumbing,average,5,5,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,63
+PLU-14,Apex Flow Plumbing,plumbing,neglected,7,7,0,0,100.0,0.0,0,12,1,5,6,8.3,91.7,5,A,18
+PLU-15,IronPipe Plumbing Co.,plumbing,strong,4,4,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,99
+BOU-16,Willow & Wren Boutique,boutique,strong,4,4,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,84
+BOU-17,The Velvet Rack,boutique,average,6,6,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,58
+BOU-18,Fern & Thread,boutique,neglected,8,8,0,0,100.0,0.0,0,12,1,5,6,8.3,91.7,5,A,28
+BOU-19,Golden Hour Boutique,boutique,strong,4,4,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,94
+BOU-20,Little Sparrow Shop,boutique,average,6,6,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,60
+GYM-21,Ironworks Fitness,gym,average,5,5,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,60
+GYM-22,Peak Form Gym,gym,neglected,8,8,0,0,100.0,0.0,0,12,1,5,6,8.3,91.7,5,A,23
+GYM-23,Northside Strength Co.,gym,strong,4,4,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,98
+GYM-24,Forge Fitness Studio,gym,average,4,4,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,54
+GYM-25,Summit Strength Club,gym,neglected,8,8,0,0,100.0,0.0,0,12,1,5,6,8.3,91.7,5,A,28
+CAF-26,The Daily Grind Cafe,cafe,neglected,8,8,0,0,100.0,0.0,0,12,1,5,6,8.3,91.7,5,A,25
+CAF-27,Maple Leaf Coffee House,cafe,strong,4,4,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,99
+CAF-28,Bean & Bloom Cafe,cafe,average,6,6,0,0,100.0,0.0,0,12,2,4,6,16.7,83.3,5,A,61
+CAF-29,Cornerstone Coffee,cafe,neglected,8,8,0,0,100.0,0.0,0,12,1,5,6,8.3,91.7,5,A,25
+CAF-30,Wildflower Cafe,cafe,strong,4,4,0,0,100.0,0.0,0,12,3,3,6,25.0,75.0,5,A,100

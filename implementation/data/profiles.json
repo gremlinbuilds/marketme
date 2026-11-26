@@ -1,0 +1,1831 @@
+[
+  {
+    "id": "RES-01",
+    "name": "Maple & Main Kitchen",
+    "type": "restaurant",
+    "tier": "strong",
+    "city": "Dawson Creek",
+    "voice_archetype": "warm and neighbourly",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "google_business"
+      ],
+      "followers_by_platform": {
+        "instagram": 572,
+        "facebook": 772,
+        "tiktok": 498,
+        "google_business": 707
+      },
+      "total_followers": 2549,
+      "posts_per_week": 5.8,
+      "last_post_days_ago": 2,
+      "bio": "Maple & Main Kitchen | Family restaurant in Dawson Creek. Farm-to-table cooking, made fresh daily. Open Tue–Sun. Book below or call ",
+      "bio_length": 132,
+      "review_count": 147,
+      "avg_rating": 4.5,
+      "review_response_rate": 89,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form",
+        "opening_hours",
+        "photo_gallery"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Fresh out of the kitchen: truffle mushroom pasta. Come hungry. see you soon 🥰"
+      },
+      {
+        "id": "P2",
+        "text": "Quick reminder: the butternut squash soup is back. from our family to yours"
+      },
+      {
+        "id": "P3",
+        "text": "Tonight's special is the butternut squash soup — $12. see you soon ❤️"
+      },
+      {
+        "id": "P4",
+        "text": "Table for two? The truffle mushroom pasta is waiting. from our family to yours 🥰"
+      },
+      {
+        "id": "P5",
+        "text": "Thank you to everyone who stopped by this week. see you soon ❤️"
+      },
+      {
+        "id": "P6",
+        "text": "A little taste of tonight: roast chicken dinner, $22. from our family to yours ❤️"
+      },
+      {
+        "id": "P7",
+        "text": "A little behind the scenes from Wednesday. see you soon"
+      },
+      {
+        "id": "P8",
+        "text": "Slow-cooked, seasoned right, served hot. That's the smoked brisket plate. from our family to yours"
+      }
+    ]
+  },
+  {
+    "id": "RES-02",
+    "name": "The Copper Skillet",
+    "type": "restaurant",
+    "tier": "average",
+    "city": "Fort St. John",
+    "voice_archetype": "playful and bold",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "followers_by_platform": {
+        "instagram": 249,
+        "facebook": 137,
+        "tiktok": 265
+      },
+      "total_followers": 651,
+      "posts_per_week": 1.5,
+      "last_post_days_ago": 6,
+      "bio": "The Copper Skillet — Family restaurant in Fort St. John. Open we",
+      "bio_length": 64,
+      "review_count": 45,
+      "avg_rating": 3.8,
+      "review_response_rate": 42,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Fresh out of the kitchen: cedar-plank salmon. Come hungry. you heard it here first 😂"
+      },
+      {
+        "id": "P2",
+        "text": "What a week. Thank you for keeping us busy. no boring days here 🔥"
+      },
+      {
+        "id": "P3",
+        "text": "We're open Tuesday — come say hi. you heard it here first 🔥"
+      },
+      {
+        "id": "P4",
+        "text": "A little behind the scenes from Friday. no boring days here 🔥"
+      },
+      {
+        "id": "P5",
+        "text": "Thank you to everyone who stopped by this week. you heard it here first 😂"
+      },
+      {
+        "id": "P6",
+        "text": "Slow-cooked, seasoned right, served hot. That's the butternut squash soup. no boring days here 😂"
+      }
+    ]
+  },
+  {
+    "id": "RES-03",
+    "name": "Noodle House on 8th",
+    "type": "restaurant",
+    "tier": "neglected",
+    "city": "Prince George",
+    "voice_archetype": "calm and professional",
+    "presence": {
+      "platforms": [
+        "instagram"
+      ],
+      "followers_by_platform": {
+        "instagram": 93
+      },
+      "total_followers": 93,
+      "posts_per_week": 0.1,
+      "last_post_days_ago": 107,
+      "bio": "",
+      "bio_length": 0,
+      "review_count": 6,
+      "avg_rating": 3.4,
+      "review_response_rate": 7,
+      "has_website": false,
+      "website_features": [],
+      "has_profile_photo": false,
+      "opening_hours_listed": false
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "A little behind the scenes from Thursday. we look forward to seeing you"
+      },
+      {
+        "id": "P2",
+        "text": "Our smoked brisket plate is back on the menu this Friday. book your appointment"
+      },
+      {
+        "id": "P3",
+        "text": "Fresh out of the kitchen: cedar-plank salmon. Come hungry. we look forward to seeing you"
+      },
+      {
+        "id": "P4",
+        "text": "Table for two? The roast chicken dinner is waiting. book your appointment"
+      },
+      {
+        "id": "P5",
+        "text": "What a week. Thank you for keeping us busy. we look forward to seeing you"
+      }
+    ]
+  },
+  {
+    "id": "RES-04",
+    "name": "Bella's Trattoria",
+    "type": "restaurant",
+    "tier": "strong",
+    "city": "Terrace",
+    "voice_archetype": "energetic and upbeat",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "google_business"
+      ],
+      "followers_by_platform": {
+        "instagram": 742,
+        "facebook": 903,
+        "tiktok": 1717,
+        "google_business": 501
+      },
+      "total_followers": 3863,
+      "posts_per_week": 5.9,
+      "last_post_days_ago": 0,
+      "bio": "Bella's Trattoria | Family restaurant in Terrace. Farm-to-table cooking, made fresh daily. Open Tue–Sun. Book below or call u",
+      "bio_length": 125,
+      "review_count": 81,
+      "avg_rating": 4.5,
+      "review_response_rate": 99,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form",
+        "opening_hours"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Thank you to everyone who stopped by this week. let's go 🔥"
+      },
+      {
+        "id": "P2",
+        "text": "What a week. Thank you for keeping us busy. don't miss this 💪"
+      },
+      {
+        "id": "P3",
+        "text": "Tonight's special is the butternut squash soup — $12. let's go 🔥"
+      },
+      {
+        "id": "P4",
+        "text": "Table for two? The smoked brisket plate is waiting. don't miss this 💪"
+      },
+      {
+        "id": "P5",
+        "text": "Quick reminder: the truffle mushroom pasta is back. let's go 🔥"
+      },
+      {
+        "id": "P6",
+        "text": "Slow-cooked, seasoned right, served hot. That's the cedar-plank salmon. don't miss this 💪"
+      },
+      {
+        "id": "P7",
+        "text": "Closed Friday for a family day — back to normal on Wednesday. let's go"
+      }
+    ]
+  },
+  {
+    "id": "RES-05",
+    "name": "Smoky Joe's BBQ",
+    "type": "restaurant",
+    "tier": "average",
+    "city": "Quesnel",
+    "voice_archetype": "straightforward and honest",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "followers_by_platform": {
+        "instagram": 286,
+        "facebook": 139,
+        "tiktok": 74
+      },
+      "total_followers": 499,
+      "posts_per_week": 1.5,
+      "last_post_days_ago": 3,
+      "bio": "Smoky Joe's BBQ — Family restaurant in Quesnel. Open weekdays.",
+      "bio_length": 62,
+      "review_count": 31,
+      "avg_rating": 4.4,
+      "review_response_rate": 39,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "A little taste of tonight: farmhouse burger, $18. no fuss, just good work"
+      },
+      {
+        "id": "P2",
+        "text": "Fresh out of the kitchen: cedar-plank salmon. Come hungry. we show up"
+      },
+      {
+        "id": "P3",
+        "text": "Our butternut squash soup is back on the menu this Tuesday. no fuss, just good work"
+      },
+      {
+        "id": "P4",
+        "text": "Closed Monday for a family day — back to normal on Wednesday. we show up"
+      },
+      {
+        "id": "P5",
+        "text": "Quick reminder: the truffle mushroom pasta is back. no fuss, just good work"
+      },
+      {
+        "id": "P6",
+        "text": "What a week. Thank you for keeping us busy. we show up"
+      }
+    ]
+  },
+  {
+    "id": "SAL-06",
+    "name": "Luxe Locks Studio",
+    "type": "salon",
+    "tier": "average",
+    "city": "Fort St. John",
+    "voice_archetype": "polished and minimal",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "followers_by_platform": {
+        "instagram": 158,
+        "facebook": 133,
+        "tiktok": 223
+      },
+      "total_followers": 514,
+      "posts_per_week": 2.0,
+      "last_post_days_ago": 5,
+      "bio": "Luxe Locks Studio — Hair salon in Fort St. John. Open weekdays.",
+      "bio_length": 63,
+      "review_count": 64,
+      "avg_rating": 4.1,
+      "review_response_rate": 60,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Good hair days start here. gel manicure, $48. less, but better"
+      },
+      {
+        "id": "P2",
+        "text": "Your hair called — it wants the signature blowout. $42. new in"
+      },
+      {
+        "id": "P3",
+        "text": "Closed Thursday for a family day — back to normal on Wednesday. less, but better"
+      },
+      {
+        "id": "P4",
+        "text": "A little behind the scenes from Wednesday. new in 🤍"
+      },
+      {
+        "id": "P5",
+        "text": "We're open Monday — come say hi. less, but better"
+      },
+      {
+        "id": "P6",
+        "text": "Before and after, no filter needed. signature blowout. new in ✨"
+      }
+    ]
+  },
+  {
+    "id": "SAL-07",
+    "name": "The Curl Bar",
+    "type": "salon",
+    "tier": "neglected",
+    "city": "Prince George",
+    "voice_archetype": "cozy and storytelling",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 145,
+        "facebook": 47
+      },
+      "total_followers": 192,
+      "posts_per_week": 0.3,
+      "last_post_days_ago": 111,
+      "bio": "The Curl Bar",
+      "bio_length": 12,
+      "review_count": 3,
+      "avg_rating": 3.7,
+      "review_response_rate": 1,
+      "has_website": true,
+      "website_features": [],
+      "has_profile_photo": false,
+      "opening_hours_listed": false
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Fresh deep conditioning treatment heading out the door today. pull up a chair"
+      },
+      {
+        "id": "P2",
+        "text": "Before and after, no filter needed. bridal updo. made with love 🍂"
+      },
+      {
+        "id": "P3",
+        "text": "Quick reminder: the bridal updo is back. pull up a chair ☕"
+      },
+      {
+        "id": "P4",
+        "text": "Closed Tuesday for a family day — back to normal on Saturday. made with love 🍂"
+      },
+      {
+        "id": "P5",
+        "text": "A few spots left this Thursday for a deep conditioning treatment. pull up a chair 🍂"
+      }
+    ]
+  },
+  {
+    "id": "SAL-08",
+    "name": "Studio Nine Hair",
+    "type": "salon",
+    "tier": "strong",
+    "city": "Terrace",
+    "voice_archetype": "cheeky and local",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "google_business"
+      ],
+      "followers_by_platform": {
+        "instagram": 611,
+        "facebook": 995,
+        "tiktok": 1309,
+        "google_business": 1361
+      },
+      "total_followers": 4276,
+      "posts_per_week": 4.8,
+      "last_post_days_ago": 1,
+      "bio": "Studio Nine Hair | Hair salon in Terrace. Cuts, colour and care from stylists who listen. Open Tue–Sun. Book below or call us — walk-ins welcome.",
+      "bio_length": 145,
+      "review_count": 166,
+      "avg_rating": 4.3,
+      "review_response_rate": 86,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form",
+        "opening_hours"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "A little behind the scenes from Tuesday. Dawson Creek's best-kept secret 😄"
+      },
+      {
+        "id": "P2",
+        "text": "Closed Thursday for a family day — back to normal on Tuesday. tell your friends 😄"
+      },
+      {
+        "id": "P3",
+        "text": "Thank you to everyone who stopped by this week. Dawson Creek's best-kept secret 😄"
+      },
+      {
+        "id": "P4",
+        "text": "Fresh bridal updo heading out the door today. tell your friends 😄"
+      },
+      {
+        "id": "P5",
+        "text": "This Monday's transformation: precision cut. Dawson Creek's best-kept secret 😄"
+      },
+      {
+        "id": "P6",
+        "text": "Quick reminder: the signature blowout is back. tell your friends 😄"
+      },
+      {
+        "id": "P7",
+        "text": "What a week. Thank you for keeping us busy. Dawson Creek's best-kept secret"
+      }
+    ]
+  },
+  {
+    "id": "SAL-09",
+    "name": "Golden Comb Salon",
+    "type": "salon",
+    "tier": "average",
+    "city": "Quesnel",
+    "voice_archetype": "warm and neighbourly",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 364,
+        "facebook": 473
+      },
+      "total_followers": 837,
+      "posts_per_week": 1.2,
+      "last_post_days_ago": 6,
+      "bio": "Golden Comb Salon — Hair salon in Quesnel. Open weekdays.",
+      "bio_length": 57,
+      "review_count": 30,
+      "avg_rating": 3.8,
+      "review_response_rate": 43,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Closed Wednesday for a family day — back to normal on Tuesday. see you soon ❤️"
+      },
+      {
+        "id": "P2",
+        "text": "Fresh bridal updo heading out the door today. from our family to yours 🥰"
+      },
+      {
+        "id": "P3",
+        "text": "A few spots left this Thursday for a signature blowout. see you soon 🥰"
+      },
+      {
+        "id": "P4",
+        "text": "Good hair days start here. deep conditioning treatment, $55. from our family to yours 🥰"
+      },
+      {
+        "id": "P5",
+        "text": "Your hair called — it wants the gel manicure. $48. see you soon ❤️"
+      },
+      {
+        "id": "P6",
+        "text": "Before and after, no filter needed. deep conditioning treatment. from our family to yours"
+      }
+    ]
+  },
+  {
+    "id": "SAL-10",
+    "name": "Blush & Blade",
+    "type": "salon",
+    "tier": "neglected",
+    "city": "Williams Lake",
+    "voice_archetype": "playful and bold",
+    "presence": {
+      "platforms": [
+        "instagram"
+      ],
+      "followers_by_platform": {
+        "instagram": 186
+      },
+      "total_followers": 186,
+      "posts_per_week": 0.3,
+      "last_post_days_ago": 60,
+      "bio": "",
+      "bio_length": 0,
+      "review_count": 11,
+      "avg_rating": 3.6,
+      "review_response_rate": 15,
+      "has_website": false,
+      "website_features": [],
+      "has_profile_photo": false,
+      "opening_hours_listed": false
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Your hair called — it wants the deep conditioning treatment. $55. you heard it here first 🔥"
+      },
+      {
+        "id": "P2",
+        "text": "Fresh precision cut heading out the door today. no boring days here 🔥"
+      },
+      {
+        "id": "P3",
+        "text": "We're open Friday — come say hi. you heard it here first"
+      },
+      {
+        "id": "P4",
+        "text": "Thank you to everyone who stopped by this week. no boring days here 🔥"
+      },
+      {
+        "id": "P5",
+        "text": "Good hair days start here. deep conditioning treatment, $55. you heard it here first 🔥"
+      }
+    ]
+  },
+  {
+    "id": "PLU-11",
+    "name": "ClearFlow Plumbing",
+    "type": "plumbing",
+    "tier": "neglected",
+    "city": "Prince George",
+    "voice_archetype": "calm and professional",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 103,
+        "facebook": 37
+      },
+      "total_followers": 140,
+      "posts_per_week": 0.1,
+      "last_post_days_ago": 72,
+      "bio": "",
+      "bio_length": 0,
+      "review_count": 5,
+      "avg_rating": 3.8,
+      "review_response_rate": 9,
+      "has_website": false,
+      "website_features": [],
+      "has_profile_photo": false,
+      "opening_hours_listed": false
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Don't wait for a small leak to become a big bill. drain cleaning from $149. we look forward to seeing you"
+      },
+      {
+        "id": "P2",
+        "text": "Thank you to everyone who stopped by this week. book your appointment"
+      },
+      {
+        "id": "P3",
+        "text": "Quick reminder: the water heater install is back. we look forward to seeing you"
+      },
+      {
+        "id": "P4",
+        "text": "What a week. Thank you for keeping us busy. book your appointment"
+      },
+      {
+        "id": "P5",
+        "text": "Closed Friday for a family day — back to normal on Wednesday. we look forward to seeing you"
+      }
+    ]
+  },
+  {
+    "id": "PLU-12",
+    "name": "Summit Pipe & Drain",
+    "type": "plumbing",
+    "tier": "strong",
+    "city": "Terrace",
+    "voice_archetype": "energetic and upbeat",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "google_business"
+      ],
+      "followers_by_platform": {
+        "instagram": 879,
+        "facebook": 1358,
+        "tiktok": 1116,
+        "google_business": 839
+      },
+      "total_followers": 4192,
+      "posts_per_week": 5.9,
+      "last_post_days_ago": 1,
+      "bio": "Summit Pipe & Drain | Plumbing & heating in Terrace. Licensed, insured, and on time — every time. Open Tue–Sun. Book below or call us — wa",
+      "bio_length": 138,
+      "review_count": 145,
+      "avg_rating": 4.9,
+      "review_response_rate": 94,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form",
+        "opening_hours",
+        "photo_gallery"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Cold snap coming — if your pipes are acting up, we do fixture replacement. let's go"
+      },
+      {
+        "id": "P2",
+        "text": "Don't wait for a small leak to become a big bill. frozen pipe thaw from $220. don't miss this 🔥"
+      },
+      {
+        "id": "P3",
+        "text": "Thank you to everyone who stopped by this week. let's go 💪"
+      },
+      {
+        "id": "P4",
+        "text": "What a week. Thank you for keeping us busy. don't miss this 🔥"
+      },
+      {
+        "id": "P5",
+        "text": "A little behind the scenes from Thursday. let's go 💪"
+      },
+      {
+        "id": "P6",
+        "text": "Another frozen pipe thaw done right, on time. don't miss this 💪"
+      },
+      {
+        "id": "P7",
+        "text": "This Tuesday on the job: leak repair. let's go 💪"
+      },
+      {
+        "id": "P8",
+        "text": "We're open Wednesday — come say hi. don't miss this"
+      }
+    ]
+  },
+  {
+    "id": "PLU-13",
+    "name": "True North Plumbing",
+    "type": "plumbing",
+    "tier": "average",
+    "city": "Quesnel",
+    "voice_archetype": "straightforward and honest",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "followers_by_platform": {
+        "instagram": 286,
+        "facebook": 207,
+        "tiktok": 301
+      },
+      "total_followers": 794,
+      "posts_per_week": 1.3,
+      "last_post_days_ago": 3,
+      "bio": "True North Plumbing — Plumbing & heating in Quesnel. Open weekdays.",
+      "bio_length": 67,
+      "review_count": 56,
+      "avg_rating": 4.0,
+      "review_response_rate": 50,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Fixed, tested, cleaned up. That's a water heater install. no fuss, just good work"
+      },
+      {
+        "id": "P2",
+        "text": "Closed Tuesday for a family day — back to normal on Monday. we show up"
+      },
+      {
+        "id": "P3",
+        "text": "This Tuesday on the job: water heater install. no fuss, just good work"
+      },
+      {
+        "id": "P4",
+        "text": "Don't wait for a small leak to become a big bill. bathroom rough-in from $620. we show up"
+      },
+      {
+        "id": "P5",
+        "text": "Cold snap coming — if your pipes are acting up, we do bathroom rough-in. no fuss, just good work"
+      },
+      {
+        "id": "P6",
+        "text": "What a week. Thank you for keeping us busy. we show up"
+      }
+    ]
+  },
+  {
+    "id": "PLU-14",
+    "name": "Apex Flow Plumbing",
+    "type": "plumbing",
+    "tier": "neglected",
+    "city": "Williams Lake",
+    "voice_archetype": "polished and minimal",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 79,
+        "facebook": 65
+      },
+      "total_followers": 144,
+      "posts_per_week": 0.3,
+      "last_post_days_ago": 79,
+      "bio": "",
+      "bio_length": 0,
+      "review_count": 11,
+      "avg_rating": 3.2,
+      "review_response_rate": 2,
+      "has_website": true,
+      "website_features": [],
+      "has_profile_photo": false,
+      "opening_hours_listed": false
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Don't wait for a small leak to become a big bill. water heater install from $950. less, but better 🤍"
+      },
+      {
+        "id": "P2",
+        "text": "Another fixture replacement done right, on time. new in 🤍"
+      },
+      {
+        "id": "P3",
+        "text": "Quick reminder: the water heater install is back. less, but better"
+      },
+      {
+        "id": "P4",
+        "text": "A little behind the scenes from Tuesday. new in"
+      },
+      {
+        "id": "P5",
+        "text": "What a week. Thank you for keeping us busy. less, but better 🤍"
+      }
+    ]
+  },
+  {
+    "id": "PLU-15",
+    "name": "IronPipe Plumbing Co.",
+    "type": "plumbing",
+    "tier": "strong",
+    "city": "Dawson Creek",
+    "voice_archetype": "cozy and storytelling",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "google_business"
+      ],
+      "followers_by_platform": {
+        "instagram": 1023,
+        "facebook": 547,
+        "tiktok": 1078,
+        "google_business": 784
+      },
+      "total_followers": 3432,
+      "posts_per_week": 5.4,
+      "last_post_days_ago": 2,
+      "bio": "IronPipe Plumbing Co. | Plumbing & heating in Dawson Creek. Licensed, insured, and on time — every time. Open Tue–Sun. Book below or call us — walk-ins ",
+      "bio_length": 152,
+      "review_count": 185,
+      "avg_rating": 4.4,
+      "review_response_rate": 91,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form",
+        "opening_hours",
+        "photo_gallery"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "We're open Tuesday — come say hi. pull up a chair"
+      },
+      {
+        "id": "P2",
+        "text": "This Tuesday on the job: bathroom rough-in. made with love 🍂"
+      },
+      {
+        "id": "P3",
+        "text": "Don't wait for a small leak to become a big bill. water heater install from $950. pull up a chair ☕"
+      },
+      {
+        "id": "P4",
+        "text": "Closed Thursday for a family day — back to normal on Saturday. made with love"
+      },
+      {
+        "id": "P5",
+        "text": "Same-day water heater install when you need it. $950. pull up a chair 🍂"
+      },
+      {
+        "id": "P6",
+        "text": "What a week. Thank you for keeping us busy. made with love 🍂"
+      },
+      {
+        "id": "P7",
+        "text": "Thank you to everyone who stopped by this week. pull up a chair"
+      },
+      {
+        "id": "P8",
+        "text": "Another bathroom rough-in done right, on time. made with love"
+      }
+    ]
+  },
+  {
+    "id": "BOU-16",
+    "name": "Willow & Wren Boutique",
+    "type": "boutique",
+    "tier": "strong",
+    "city": "Terrace",
+    "voice_archetype": "cheeky and local",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "followers_by_platform": {
+        "instagram": 727,
+        "facebook": 1517,
+        "tiktok": 1232
+      },
+      "total_followers": 3476,
+      "posts_per_week": 4.3,
+      "last_post_days_ago": 2,
+      "bio": "Willow & Wren Boutique | Local boutique in Terrace. Small-batch finds, chosen by hand. Open Tue–Sun. Book below or call us — walk-ins welcome.",
+      "bio_length": 142,
+      "review_count": 140,
+      "avg_rating": 4.7,
+      "review_response_rate": 86,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form",
+        "opening_hours"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "This Thursday's favourite: the linen midi dress. $89. Dawson Creek's best-kept secret 😄"
+      },
+      {
+        "id": "P2",
+        "text": "Styled for the weekend: linen midi dress. tell your friends 👋"
+      },
+      {
+        "id": "P3",
+        "text": "A little behind the scenes from Thursday. Dawson Creek's best-kept secret 😄"
+      },
+      {
+        "id": "P4",
+        "text": "What a week. Thank you for keeping us busy. tell your friends"
+      },
+      {
+        "id": "P5",
+        "text": "New in: knit cardigan, $96. Dawson Creek's best-kept secret 😄"
+      },
+      {
+        "id": "P6",
+        "text": "The ceramic vase is back in stock — it never lasts long. tell your friends 👋"
+      },
+      {
+        "id": "P7",
+        "text": "Quick reminder: the ceramic vase is back. Dawson Creek's best-kept secret"
+      },
+      {
+        "id": "P8",
+        "text": "We're open Tuesday — come say hi. tell your friends"
+      }
+    ]
+  },
+  {
+    "id": "BOU-17",
+    "name": "The Velvet Rack",
+    "type": "boutique",
+    "tier": "average",
+    "city": "Quesnel",
+    "voice_archetype": "warm and neighbourly",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 152,
+        "facebook": 194
+      },
+      "total_followers": 346,
+      "posts_per_week": 1.5,
+      "last_post_days_ago": 3,
+      "bio": "The Velvet Rack — Local boutique in Quesnel. Open weekdays.",
+      "bio_length": 59,
+      "review_count": 36,
+      "avg_rating": 4.2,
+      "review_response_rate": 59,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Styled for the weekend: hand-poured candle. see you soon"
+      },
+      {
+        "id": "P2",
+        "text": "Thank you to everyone who stopped by this week. from our family to yours ❤️"
+      },
+      {
+        "id": "P3",
+        "text": "New in: hand-poured candle, $28. see you soon ❤️"
+      },
+      {
+        "id": "P4",
+        "text": "For the ones who notice the little things — ceramic vase. from our family to yours 🥰"
+      },
+      {
+        "id": "P5",
+        "text": "What a week. Thank you for keeping us busy. see you soon 🥰"
+      },
+      {
+        "id": "P6",
+        "text": "Quick reminder: the ceramic vase is back. from our family to yours ❤️"
+      }
+    ]
+  },
+  {
+    "id": "BOU-18",
+    "name": "Fern & Thread",
+    "type": "boutique",
+    "tier": "neglected",
+    "city": "Williams Lake",
+    "voice_archetype": "playful and bold",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 48,
+        "facebook": 117
+      },
+      "total_followers": 165,
+      "posts_per_week": 0.3,
+      "last_post_days_ago": 101,
+      "bio": "F",
+      "bio_length": 1,
+      "review_count": 9,
+      "avg_rating": 3.5,
+      "review_response_rate": 3,
+      "has_website": true,
+      "website_features": [],
+      "has_profile_photo": false,
+      "opening_hours_listed": false
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Small detail, big difference. Meet the ceramic vase. you heard it here first 🔥"
+      },
+      {
+        "id": "P2",
+        "text": "A little behind the scenes from Monday. no boring days here 😂"
+      },
+      {
+        "id": "P3",
+        "text": "New in: knit cardigan, $96. you heard it here first 🔥"
+      },
+      {
+        "id": "P4",
+        "text": "We're open Monday — come say hi. no boring days here 🔥"
+      },
+      {
+        "id": "P5",
+        "text": "What a week. Thank you for keeping us busy. you heard it here first 🔥"
+      }
+    ]
+  },
+  {
+    "id": "BOU-19",
+    "name": "Golden Hour Boutique",
+    "type": "boutique",
+    "tier": "strong",
+    "city": "Dawson Creek",
+    "voice_archetype": "calm and professional",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "followers_by_platform": {
+        "instagram": 957,
+        "facebook": 865,
+        "tiktok": 2073
+      },
+      "total_followers": 3895,
+      "posts_per_week": 4.4,
+      "last_post_days_ago": 0,
+      "bio": "Golden Hour Boutique | Local boutique in Dawson Creek. Small-batch finds, chosen by hand. Open Tue–Sun. Book below or call us — walk-in",
+      "bio_length": 135,
+      "review_count": 81,
+      "avg_rating": 4.6,
+      "review_response_rate": 93,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form",
+        "opening_hours"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "New in: wool throw, $74. we look forward to seeing you"
+      },
+      {
+        "id": "P2",
+        "text": "The linen midi dress is back in stock — it never lasts long. book your appointment"
+      },
+      {
+        "id": "P3",
+        "text": "Styled for the weekend: leather tote. we look forward to seeing you"
+      },
+      {
+        "id": "P4",
+        "text": "Closed Wednesday for a family day — back to normal on Friday. book your appointment"
+      },
+      {
+        "id": "P5",
+        "text": "We're open Monday — come say hi. we look forward to seeing you"
+      },
+      {
+        "id": "P6",
+        "text": "A little behind the scenes from Monday. book your appointment"
+      },
+      {
+        "id": "P7",
+        "text": "This Saturday's favourite: the hand-poured candle. $28. we look forward to seeing you"
+      },
+      {
+        "id": "P8",
+        "text": "Thank you to everyone who stopped by this week. book your appointment"
+      }
+    ]
+  },
+  {
+    "id": "BOU-20",
+    "name": "Little Sparrow Shop",
+    "type": "boutique",
+    "tier": "average",
+    "city": "Fort St. John",
+    "voice_archetype": "energetic and upbeat",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 173,
+        "facebook": 512
+      },
+      "total_followers": 685,
+      "posts_per_week": 1.1,
+      "last_post_days_ago": 5,
+      "bio": "Little Sparrow Shop — Local boutique in Fort St. John. Open weekdays.",
+      "bio_length": 69,
+      "review_count": 43,
+      "avg_rating": 4.5,
+      "review_response_rate": 58,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "We're open Thursday — come say hi. let's go 🔥"
+      },
+      {
+        "id": "P2",
+        "text": "New in: hand-poured candle, $28. don't miss this 🔥"
+      },
+      {
+        "id": "P3",
+        "text": "What a week. Thank you for keeping us busy. let's go 🔥"
+      },
+      {
+        "id": "P4",
+        "text": "Styled for the weekend: linen midi dress. don't miss this"
+      },
+      {
+        "id": "P5",
+        "text": "For the ones who notice the little things — linen midi dress. let's go 💪"
+      },
+      {
+        "id": "P6",
+        "text": "The wool throw is back in stock — it never lasts long. don't miss this 💪"
+      }
+    ]
+  },
+  {
+    "id": "GYM-21",
+    "name": "Ironworks Fitness",
+    "type": "gym",
+    "tier": "average",
+    "city": "Quesnel",
+    "voice_archetype": "straightforward and honest",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 630,
+        "facebook": 220
+      },
+      "total_followers": 850,
+      "posts_per_week": 1.6,
+      "last_post_days_ago": 5,
+      "bio": "Ironworks Fitness — Fitness & strength gym in Quesnel. Open weekdays.",
+      "bio_length": 69,
+      "review_count": 37,
+      "avg_rating": 4.0,
+      "review_response_rate": 42,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "What a week. Thank you for keeping us busy. no fuss, just good work"
+      },
+      {
+        "id": "P2",
+        "text": "Tomorrow's personal training session is on. $75 a spot. we show up"
+      },
+      {
+        "id": "P3",
+        "text": "Thank you to everyone who stopped by this week. no fuss, just good work"
+      },
+      {
+        "id": "P4",
+        "text": "New week, same promise: the spin class will meet you where you are. we show up"
+      },
+      {
+        "id": "P5",
+        "text": "We're open Tuesday — come say hi. no fuss, just good work"
+      },
+      {
+        "id": "P6",
+        "text": "Showed up, put in the work. That's the personal training session. we show up"
+      }
+    ]
+  },
+  {
+    "id": "GYM-22",
+    "name": "Peak Form Gym",
+    "type": "gym",
+    "tier": "neglected",
+    "city": "Williams Lake",
+    "voice_archetype": "polished and minimal",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 96,
+        "facebook": 63
+      },
+      "total_followers": 159,
+      "posts_per_week": 0.4,
+      "last_post_days_ago": 84,
+      "bio": "",
+      "bio_length": 0,
+      "review_count": 13,
+      "avg_rating": 4.2,
+      "review_response_rate": 2,
+      "has_website": false,
+      "website_features": [],
+      "has_profile_photo": false,
+      "opening_hours_listed": false
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "We're open Wednesday — come say hi. less, but better"
+      },
+      {
+        "id": "P2",
+        "text": "Stronger than last Friday. Come see what the spin class is about. new in ✨"
+      },
+      {
+        "id": "P3",
+        "text": "Quick reminder: the personal training session is back. less, but better 🤍"
+      },
+      {
+        "id": "P4",
+        "text": "Showed up, put in the work. That's the 6am strength class. new in ✨"
+      },
+      {
+        "id": "P5",
+        "text": "A little behind the scenes from Friday. less, but better"
+      }
+    ]
+  },
+  {
+    "id": "GYM-23",
+    "name": "Northside Strength Co.",
+    "type": "gym",
+    "tier": "strong",
+    "city": "Dawson Creek",
+    "voice_archetype": "cozy and storytelling",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "followers_by_platform": {
+        "instagram": 1231,
+        "facebook": 832,
+        "tiktok": 1078
+      },
+      "total_followers": 3141,
+      "posts_per_week": 5.7,
+      "last_post_days_ago": 1,
+      "bio": "Northside Strength Co. | Fitness & strength gym in Dawson Creek. Real coaching for real people. Open Tue–Sun. Book below or call u",
+      "bio_length": 130,
+      "review_count": 174,
+      "avg_rating": 4.8,
+      "review_response_rate": 86,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form",
+        "opening_hours",
+        "photo_gallery"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Stronger than last Monday. Come see what the mobility workshop is about. pull up a chair 🍂"
+      },
+      {
+        "id": "P2",
+        "text": "A little behind the scenes from Tuesday. made with love 🍂"
+      },
+      {
+        "id": "P3",
+        "text": "Tomorrow's spin class is on. $22 a spot. pull up a chair ☕"
+      },
+      {
+        "id": "P4",
+        "text": "No shortcuts, just the work. open mat night, Wednesday. made with love"
+      },
+      {
+        "id": "P5",
+        "text": "Quick reminder: the open mat night is back. pull up a chair"
+      },
+      {
+        "id": "P6",
+        "text": "New week, same promise: the 6am strength class will meet you where you are. made with love 🍂"
+      },
+      {
+        "id": "P7",
+        "text": "Thank you to everyone who stopped by this week. pull up a chair ☕"
+      }
+    ]
+  },
+  {
+    "id": "GYM-24",
+    "name": "Forge Fitness Studio",
+    "type": "gym",
+    "tier": "average",
+    "city": "Fort St. John",
+    "voice_archetype": "cheeky and local",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "followers_by_platform": {
+        "instagram": 63,
+        "facebook": 154,
+        "tiktok": 204
+      },
+      "total_followers": 421,
+      "posts_per_week": 2.0,
+      "last_post_days_ago": 4,
+      "bio": "Forge Fitness Studio — Fitness & strength gym in Fort St. John. Open weekdays.",
+      "bio_length": 78,
+      "review_count": 57,
+      "avg_rating": 4.2,
+      "review_response_rate": 40,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Showed up, put in the work. That's the 6am strength class. Dawson Creek's best-kept secret 😄"
+      },
+      {
+        "id": "P2",
+        "text": "Quick reminder: the mobility workshop is back. tell your friends 👋"
+      },
+      {
+        "id": "P3",
+        "text": "We're open Friday — come say hi. Dawson Creek's best-kept secret 👋"
+      },
+      {
+        "id": "P4",
+        "text": "Closed Tuesday for a family day — back to normal on Saturday. tell your friends 👋"
+      },
+      {
+        "id": "P5",
+        "text": "Tomorrow's spin class is on. $22 a spot. Dawson Creek's best-kept secret 😄"
+      },
+      {
+        "id": "P6",
+        "text": "What a week. Thank you for keeping us busy. tell your friends"
+      }
+    ]
+  },
+  {
+    "id": "GYM-25",
+    "name": "Summit Strength Club",
+    "type": "gym",
+    "tier": "neglected",
+    "city": "Prince George",
+    "voice_archetype": "warm and neighbourly",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 73,
+        "facebook": 84
+      },
+      "total_followers": 157,
+      "posts_per_week": 0.1,
+      "last_post_days_ago": 94,
+      "bio": "hi",
+      "bio_length": 2,
+      "review_count": 2,
+      "avg_rating": 4.0,
+      "review_response_rate": 12,
+      "has_website": false,
+      "website_features": [],
+      "has_profile_photo": false,
+      "opening_hours_listed": false
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Thank you to everyone who stopped by this week. see you soon"
+      },
+      {
+        "id": "P2",
+        "text": "Bring a friend to the 6am strength class this Tuesday — first one's on us. from our family to yours ❤️"
+      },
+      {
+        "id": "P3",
+        "text": "A little behind the scenes from Tuesday. see you soon 🥰"
+      },
+      {
+        "id": "P4",
+        "text": "What a week. Thank you for keeping us busy. from our family to yours ❤️"
+      },
+      {
+        "id": "P5",
+        "text": "Quick reminder: the beginner bootcamp is back. see you soon 🥰"
+      }
+    ]
+  },
+  {
+    "id": "CAF-26",
+    "name": "The Daily Grind Cafe",
+    "type": "cafe",
+    "tier": "neglected",
+    "city": "Williams Lake",
+    "voice_archetype": "playful and bold",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 55,
+        "facebook": 53
+      },
+      "total_followers": 108,
+      "posts_per_week": 0.0,
+      "last_post_days_ago": 77,
+      "bio": "",
+      "bio_length": 0,
+      "review_count": 5,
+      "avg_rating": 3.3,
+      "review_response_rate": 4,
+      "has_website": true,
+      "website_features": [],
+      "has_profile_photo": false,
+      "opening_hours_listed": false
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "The sourdough toast is back, and yes, it's as good as you remember. $8. you heard it here first"
+      },
+      {
+        "id": "P2",
+        "text": "A little behind the scenes from Monday. no boring days here 😂"
+      },
+      {
+        "id": "P3",
+        "text": "We're open Friday — come say hi. you heard it here first 🔥"
+      },
+      {
+        "id": "P4",
+        "text": "Your usual is ready. cold brew, $6. no boring days here 😂"
+      },
+      {
+        "id": "P5",
+        "text": "Closed Tuesday for a family day — back to normal on Thursday. you heard it here first 🔥"
+      }
+    ]
+  },
+  {
+    "id": "CAF-27",
+    "name": "Maple Leaf Coffee House",
+    "type": "cafe",
+    "tier": "strong",
+    "city": "Dawson Creek",
+    "voice_archetype": "calm and professional",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok"
+      ],
+      "followers_by_platform": {
+        "instagram": 596,
+        "facebook": 589,
+        "tiktok": 1306
+      },
+      "total_followers": 2491,
+      "posts_per_week": 4.5,
+      "last_post_days_ago": 0,
+      "bio": "Maple Leaf Coffee House | Neighbourhood cafe in Dawson Creek. Good coffee, fresh baking, no rush. Open Tue–Sun. Book below or call us — walk-ins welcom",
+      "bio_length": 151,
+      "review_count": 138,
+      "avg_rating": 4.4,
+      "review_response_rate": 93,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form",
+        "opening_hours",
+        "photo_gallery"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Slow Friday mornings call for a espresso flight. we look forward to seeing you"
+      },
+      {
+        "id": "P2",
+        "text": "Baked fresh this morning — the cinnamon bun won't last past noon. book your appointment"
+      },
+      {
+        "id": "P3",
+        "text": "A little behind the scenes from Friday. we look forward to seeing you"
+      },
+      {
+        "id": "P4",
+        "text": "Quick reminder: the cinnamon bun is back. book your appointment"
+      },
+      {
+        "id": "P5",
+        "text": "First pour of the day: pumpkin spice latte. we look forward to seeing you"
+      },
+      {
+        "id": "P6",
+        "text": "We're open Monday — come say hi. book your appointment"
+      },
+      {
+        "id": "P7",
+        "text": "Your usual is ready. oat milk latte, $6. we look forward to seeing you"
+      },
+      {
+        "id": "P8",
+        "text": "Thank you to everyone who stopped by this week. book your appointment"
+      }
+    ]
+  },
+  {
+    "id": "CAF-28",
+    "name": "Bean & Bloom Cafe",
+    "type": "cafe",
+    "tier": "average",
+    "city": "Fort St. John",
+    "voice_archetype": "energetic and upbeat",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "followers_by_platform": {
+        "instagram": 418,
+        "facebook": 252
+      },
+      "total_followers": 670,
+      "posts_per_week": 1.7,
+      "last_post_days_ago": 4,
+      "bio": "Bean & Bloom Cafe — Neighbourhood cafe in Fort St. John. Open ",
+      "bio_length": 62,
+      "review_count": 29,
+      "avg_rating": 3.9,
+      "review_response_rate": 56,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Slow Monday mornings call for a espresso flight. let's go"
+      },
+      {
+        "id": "P2",
+        "text": "Quick reminder: the sourdough toast is back. don't miss this 💪"
+      },
+      {
+        "id": "P3",
+        "text": "Baked fresh this morning — the cinnamon bun won't last past noon. let's go 🔥"
+      },
+      {
+        "id": "P4",
+        "text": "First pour of the day: espresso flight. don't miss this 💪"
+      },
+      {
+        "id": "P5",
+        "text": "A little behind the scenes from Tuesday. let's go 💪"
+      },
+      {
+        "id": "P6",
+        "text": "Rainy day, warm cup. That's the pumpkin spice latte. don't miss this 🔥"
+      }
+    ]
+  },
+  {
+    "id": "CAF-29",
+    "name": "Cornerstone Coffee",
+    "type": "cafe",
+    "tier": "neglected",
+    "city": "Prince George",
+    "voice_archetype": "straightforward and honest",
+    "presence": {
+      "platforms": [
+        "instagram"
+      ],
+      "followers_by_platform": {
+        "instagram": 161
+      },
+      "total_followers": 161,
+      "posts_per_week": 0.2,
+      "last_post_days_ago": 96,
+      "bio": "",
+      "bio_length": 0,
+      "review_count": 2,
+      "avg_rating": 4.1,
+      "review_response_rate": 14,
+      "has_website": true,
+      "website_features": [],
+      "has_profile_photo": false,
+      "opening_hours_listed": false
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "Slow Wednesday mornings call for a espresso flight. no fuss, just good work"
+      },
+      {
+        "id": "P2",
+        "text": "The oat milk latte is back, and yes, it's as good as you remember. $6. we show up"
+      },
+      {
+        "id": "P3",
+        "text": "Quick reminder: the espresso flight is back. no fuss, just good work"
+      },
+      {
+        "id": "P4",
+        "text": "Closed Tuesday for a family day — back to normal on Friday. we show up"
+      },
+      {
+        "id": "P5",
+        "text": "Your usual is ready. pumpkin spice latte, $7. no fuss, just good work"
+      }
+    ]
+  },
+  {
+    "id": "CAF-30",
+    "name": "Wildflower Cafe",
+    "type": "cafe",
+    "tier": "strong",
+    "city": "Terrace",
+    "voice_archetype": "polished and minimal",
+    "presence": {
+      "platforms": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "google_business"
+      ],
+      "followers_by_platform": {
+        "instagram": 249,
+        "facebook": 147,
+        "tiktok": 553,
+        "google_business": 474
+      },
+      "total_followers": 1423,
+      "posts_per_week": 4.2,
+      "last_post_days_ago": 1,
+      "bio": "Wildflower Cafe | Neighbourhood cafe in Terrace. Good coffee, fresh baking, no rush. Open Tue–Sun. Book below or call us — walk-ins welc",
+      "bio_length": 136,
+      "review_count": 112,
+      "avg_rating": 4.9,
+      "review_response_rate": 98,
+      "has_website": true,
+      "website_features": [
+        "online_menu_or_price_list",
+        "online_booking",
+        "contact_form",
+        "opening_hours",
+        "photo_gallery"
+      ],
+      "has_profile_photo": true,
+      "opening_hours_listed": true
+    },
+    "posts": [
+      {
+        "id": "P1",
+        "text": "We're open Wednesday — come say hi. less, but better"
+      },
+      {
+        "id": "P2",
+        "text": "Closed Wednesday for a family day — back to normal on Saturday. new in 🤍"
+      },
+      {
+        "id": "P3",
+        "text": "First pour of the day: oat milk latte. less, but better"
+      },
+      {
+        "id": "P4",
+        "text": "Your usual is ready. espresso flight, $9. new in"
+      },
+      {
+        "id": "P5",
+        "text": "Baked fresh this morning — the cold brew won't last past noon. less, but better"
+      },
+      {
+        "id": "P6",
+        "text": "Quick reminder: the cinnamon bun is back. new in ✨"
+      },
+      {
+        "id": "P7",
+        "text": "What a week. Thank you for keeping us busy. less, but better"
+      }
+    ]
+  }
+]
