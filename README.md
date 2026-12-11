@@ -2,7 +2,7 @@
 
 An evidence-grounded, three-stage AI pipeline that audits a local business's
 online presence and writes marketing recommendations where **every claim is
-tied to evidence** — built to measure how much grounding actually reduces
+tied to evidence**  built to measure how much grounding actually reduces
 hallucination versus an ungrounded baseline.
 
 ## Results (30 synthetic business profiles, computed by running the code)
@@ -21,11 +21,11 @@ Full numbers: [RESULTS_SUMMARY.md](RESULTS_SUMMARY.md) · raw data in `results/`
 
 ## How it works
 
-1. **Scout** — assembles a structured presence record and labels every
+1. **Scout**  assembles a structured presence record and labels every
    observation with an evidence ID.
-2. **Voice profiler** — computes tone, vocabulary, signature phrases and
+2. **Voice profiler** computes tone, vocabulary, signature phrases and
    consistency from the business's own posts.
-3. **Audit writer** — generates the audit; a claim verifier then checks every
+3. **Audit writer**  generates the audit; a claim verifier then checks every
    claim against the evidence record.
 
 ## Run it (zero-cost, deterministic)
